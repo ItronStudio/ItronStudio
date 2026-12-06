@@ -1,0 +1,11 @@
+[
+  {
+    "id": "tetragon",
+    "name": "Tetragon",
+    "description": "Шифрованное хранилище для файлов",
+    "version": "1.0.0",
+    "price": 50,
+    "exe_name": "TetragonInstaller.exe",
+    "download_url": "https://github.com"
+  }
+]
